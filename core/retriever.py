@@ -18,7 +18,7 @@ PAGE_CONTINUATION_SUFFIX = re.compile(
 _CORPUS_TEXT_CACHE: dict[str, str] = {}
 _CORPUS_CACHE_SIGNATURE: tuple[int, int] | None = None
 
-
+    
 def clean_page_continuation(text: str) -> str:
     return PAGE_CONTINUATION_SUFFIX.sub("", text).strip()
 
